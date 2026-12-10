@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T23:51:44.535Z",
+    "generatedAt": "2026-12-10T03:50:48.600Z",
     "pipelineVersion": "1.0.0",
     "feedsRefreshedThisRun": [
       "aaaEv",
@@ -23,14 +23,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.421,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.422,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1664,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -51,13 +51,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.461,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.28,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -78,13 +78,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.445,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1492,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -105,13 +105,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.451,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1454,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -131,14 +131,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.475,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.478,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.3086,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -158,14 +158,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.392,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.394,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1788,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -186,13 +186,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.381,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2709,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -212,14 +212,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.375,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.376,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1889,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -239,14 +239,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.392,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.393,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2582,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -266,14 +266,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.42,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.421,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1474,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -293,14 +293,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.41,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.413,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.16269999999999998,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -320,14 +320,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.558,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.557,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.48310000000000003,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -347,14 +347,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.411,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.418,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1439,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -374,14 +374,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.435,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.436,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.19140000000000001,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -402,13 +402,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.436,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1705,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -429,13 +429,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.343,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1499,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -455,14 +455,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.329,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.333,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1583,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -483,13 +483,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.438,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1354,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -510,13 +510,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.494,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1333,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -537,13 +537,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.425,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.3129,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -563,14 +563,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.353,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.351,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.21539999999999998,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -591,13 +591,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.398,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.3097,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -617,14 +617,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.409,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.41,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.23170000000000002,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -644,14 +644,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.372,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.373,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.17370000000000002,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -672,13 +672,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.43,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1447,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -698,14 +698,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.333,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.335,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.16010000000000002,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -726,13 +726,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.43,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.15689999999999998,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -752,14 +752,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.37,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.371,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1387,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -779,14 +779,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.431,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.432,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1325,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -806,14 +806,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.473,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.474,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2917,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -834,13 +834,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.434,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2464,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -861,13 +861,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.383,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1696,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -888,13 +888,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.405,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2842,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -914,14 +914,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.414,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.416,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.15410000000000001,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -942,13 +942,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.438,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1429,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -969,13 +969,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.432,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1909,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -996,13 +996,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.432,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1522,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1022,14 +1022,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.391,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.393,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1573,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1049,14 +1049,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.419,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.422,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.222,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1076,14 +1076,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.4,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.401,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2993,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1103,14 +1103,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.43,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.432,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.165,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1131,13 +1131,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.365,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1631,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1157,14 +1157,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.434,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.435,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1329,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1184,14 +1184,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.436,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.437,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1591,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1212,13 +1212,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.351,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1341,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1238,14 +1238,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.376,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.377,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2483,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1265,14 +1265,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.43,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.432,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.17739999999999997,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1293,13 +1293,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.389,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.15,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1320,13 +1320,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.521,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1623,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1346,14 +1346,14 @@
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.428,
-        "updated": "2026-12-08",
+        "usdPerKwh": 0.429,
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1942,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1374,13 +1374,13 @@
       },
       "evChargingPublic": {
         "usdPerKwh": 0.431,
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1496,
         "period": "2026-09",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "source": "EIA"
       },
       "gridCo2": {
