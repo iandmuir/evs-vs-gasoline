@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T10:26:37.154Z",
+    "generatedAt": "2026-12-16T06:13:55.998Z",
     "pipelineVersion": "1.0.0",
     "feedsRefreshedThisRun": [
       "gas",
@@ -20,18 +20,18 @@
         "midGrade": 3.5972,
         "premium": 4.0116,
         "diesel": 4.9921,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.423,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1664,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -47,18 +47,18 @@
         "midGrade": 4.1419,
         "premium": 4.4163,
         "diesel": 5.5536,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.461,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.28,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -74,18 +74,18 @@
         "midGrade": 3.9693,
         "premium": 4.3031,
         "diesel": 5.4354,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.445,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1492,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -101,18 +101,18 @@
         "midGrade": 3.4136,
         "premium": 3.7913,
         "diesel": 4.7711,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.45,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1454,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -128,18 +128,18 @@
         "midGrade": 5.4355,
         "premium": 5.6426,
         "diesel": 7.0676,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.476,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.3086,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -155,18 +155,18 @@
         "midGrade": 3.4605,
         "premium": 3.7821,
         "diesel": 4.667,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.394,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1788,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -182,18 +182,18 @@
         "midGrade": 4.2899,
         "premium": 4.6995,
         "diesel": 5.7683,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.382,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2709,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -209,18 +209,18 @@
         "midGrade": 3.8835,
         "premium": 4.1378,
         "diesel": 5.4042,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.376,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1889,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -236,18 +236,18 @@
         "midGrade": 4.5142,
         "premium": 4.8974,
         "diesel": 6.179,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.391,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2582,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -263,18 +263,18 @@
         "midGrade": 3.7646,
         "premium": 4.0996,
         "diesel": 5.1631,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.421,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1474,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -290,18 +290,18 @@
         "midGrade": 3.395,
         "premium": 3.8339,
         "diesel": 4.8255,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.41,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.16269999999999998,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -317,18 +317,18 @@
         "midGrade": 5.8074,
         "premium": 6.0626,
         "diesel": 7.2039,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.554,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.48310000000000003,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -344,18 +344,18 @@
         "midGrade": 3.5633,
         "premium": 3.8181,
         "diesel": 5.1507,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.418,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1439,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -371,18 +371,18 @@
         "midGrade": 4.2264,
         "premium": 4.7936,
         "diesel": 5.2916,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.412,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.19140000000000001,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -398,18 +398,18 @@
         "midGrade": 4.0102,
         "premium": 4.5285,
         "diesel": 5.434,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.436,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1705,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -425,18 +425,18 @@
         "midGrade": 3.3657,
         "premium": 3.8841,
         "diesel": 4.6466,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.342,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1499,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -452,18 +452,18 @@
         "midGrade": 3.3807,
         "premium": 3.7805,
         "diesel": 4.5285,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.332,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1583,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -479,18 +479,18 @@
         "midGrade": 3.6687,
         "premium": 4.0866,
         "diesel": 5.0028,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.439,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1354,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -506,18 +506,18 @@
         "midGrade": 3.5236,
         "premium": 3.9259,
         "diesel": 4.8454,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.494,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1333,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -533,18 +533,18 @@
         "midGrade": 4.0067,
         "premium": 4.4868,
         "diesel": 5.5736,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.423,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.3129,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -560,18 +560,18 @@
         "midGrade": 3.9469,
         "premium": 4.2599,
         "diesel": 5.4581,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.35,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.21539999999999998,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -587,18 +587,18 @@
         "midGrade": 4.1396,
         "premium": 4.5656,
         "diesel": 5.5934,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.399,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.3097,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -614,18 +614,18 @@
         "midGrade": 4.1701,
         "premium": 4.7797,
         "diesel": 5.3209,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.407,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.23170000000000002,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -641,18 +641,18 @@
         "midGrade": 3.561,
         "premium": 4.0941,
         "diesel": 4.9068,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.376,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.17370000000000002,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -668,18 +668,18 @@
         "midGrade": 3.6106,
         "premium": 4.0169,
         "diesel": 4.8738,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.43,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1447,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -695,18 +695,18 @@
         "midGrade": 3.3706,
         "premium": 3.7137,
         "diesel": 4.717,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.339,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.16010000000000002,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -722,18 +722,18 @@
         "midGrade": 3.6435,
         "premium": 4.0103,
         "diesel": 4.678,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.43,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.15689999999999998,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -749,18 +749,18 @@
         "midGrade": 3.3957,
         "premium": 3.8542,
         "diesel": 4.6689,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.372,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1387,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -776,18 +776,18 @@
         "midGrade": 4.645,
         "premium": 4.9825,
         "diesel": 6.0504,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.433,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1325,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -803,18 +803,18 @@
         "midGrade": 4.0715,
         "premium": 4.5283,
         "diesel": 5.5269,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.474,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2917,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -830,18 +830,18 @@
         "midGrade": 4.1226,
         "premium": 4.4548,
         "diesel": 5.449,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.436,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2464,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -857,18 +857,18 @@
         "midGrade": 3.6419,
         "premium": 3.972,
         "diesel": 4.8507,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.385,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1696,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -884,18 +884,18 @@
         "midGrade": 4.2976,
         "premium": 4.6911,
         "diesel": 5.9064,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.404,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2842,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -911,18 +911,18 @@
         "midGrade": 3.6429,
         "premium": 4.0434,
         "diesel": 4.9418,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.414,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.15410000000000001,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -938,18 +938,18 @@
         "midGrade": 3.4865,
         "premium": 3.888,
         "diesel": 4.825,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.44,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1429,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -965,18 +965,18 @@
         "midGrade": 3.3865,
         "premium": 3.9222,
         "diesel": 5.0933,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.431,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1909,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -992,18 +992,18 @@
         "midGrade": 3.2939,
         "premium": 3.5923,
         "diesel": 4.3669,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.431,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1522,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1019,18 +1019,18 @@
         "midGrade": 4.1145,
         "premium": 4.406,
         "diesel": 5.7476,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.391,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1573,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1046,18 +1046,18 @@
         "midGrade": 4.2287,
         "premium": 4.6234,
         "diesel": 5.943,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.42,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.222,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1073,18 +1073,18 @@
         "midGrade": 4.1422,
         "premium": 4.5131,
         "diesel": 5.4106,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.4,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2993,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1100,18 +1100,18 @@
         "midGrade": 3.5768,
         "premium": 3.9864,
         "diesel": 4.7681,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.434,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.165,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1127,18 +1127,18 @@
         "midGrade": 3.3044,
         "premium": 3.781,
         "diesel": 4.6264,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.365,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1631,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1154,18 +1154,18 @@
         "midGrade": 3.5491,
         "premium": 3.9645,
         "diesel": 4.995,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.435,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1329,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1181,18 +1181,18 @@
         "midGrade": 3.4486,
         "premium": 3.8306,
         "diesel": 4.6767,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.425,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1591,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1208,18 +1208,18 @@
         "midGrade": 3.531,
         "premium": 3.7796,
         "diesel": 5.0874,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.352,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1341,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1235,18 +1235,18 @@
         "midGrade": 4.3051,
         "premium": 4.7357,
         "diesel": 5.552,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.376,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.2483,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1262,18 +1262,18 @@
         "midGrade": 3.8885,
         "premium": 4.2787,
         "diesel": 5.5429,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.43,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.17739999999999997,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1289,18 +1289,18 @@
         "midGrade": 4.4969,
         "premium": 4.7606,
         "diesel": 6.2041,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.389,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.15,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1316,18 +1316,18 @@
         "midGrade": 3.8212,
         "premium": 4.2716,
         "diesel": 5.5886,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.524,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1623,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1343,18 +1343,18 @@
         "midGrade": 3.6458,
         "premium": 4.2052,
         "diesel": 4.9943,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.429,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1942,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
@@ -1370,18 +1370,18 @@
         "midGrade": 3.6187,
         "premium": 3.9079,
         "diesel": 5.1181,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.427,
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "AAA"
       },
       "elecResidential": {
         "usdPerKwh": 0.1496,
         "period": "2026-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "source": "EIA"
       },
       "gridCo2": {
