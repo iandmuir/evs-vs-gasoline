@@ -1,363 +1,363 @@
 {
-  "updated": "2026-12-23T08:00:01.709390+00:00",
+  "updated": "2026-12-24T08:00:02.126606+00:00",
   "source": "AAA",
   "states": [
     {
       "state": "Alabama",
-      "gas_regular": 3.0257,
-      "gas_mid": 3.5079,
-      "gas_premium": 3.9225,
-      "gas_diesel": 4.7769
+      "gas_regular": 3.0387,
+      "gas_mid": 3.5471,
+      "gas_premium": 3.968,
+      "gas_diesel": 4.7709
     },
     {
       "state": "Alaska",
-      "gas_regular": 3.8691,
-      "gas_mid": 4.0844,
-      "gas_premium": 4.3195,
-      "gas_diesel": 5.4135
+      "gas_regular": 3.8675,
+      "gas_mid": 4.0999,
+      "gas_premium": 4.3137,
+      "gas_diesel": 5.392
     },
     {
       "state": "Arizona",
-      "gas_regular": 3.5196,
-      "gas_mid": 3.8827,
-      "gas_premium": 4.2173,
-      "gas_diesel": 5.0963
+      "gas_regular": 3.522,
+      "gas_mid": 3.897,
+      "gas_premium": 4.2241,
+      "gas_diesel": 5.0831
     },
     {
       "state": "Arkansas",
-      "gas_regular": 2.924,
-      "gas_mid": 3.4293,
-      "gas_premium": 3.8139,
-      "gas_diesel": 4.5054
+      "gas_regular": 2.916,
+      "gas_mid": 3.419,
+      "gas_premium": 3.7901,
+      "gas_diesel": 4.4846
     },
     {
       "state": "California",
-      "gas_regular": 5.1448,
-      "gas_mid": 5.3773,
-      "gas_premium": 5.5778,
-      "gas_diesel": 6.7982
+      "gas_regular": 5.1449,
+      "gas_mid": 5.3799,
+      "gas_premium": 5.5797,
+      "gas_diesel": 6.7954
     },
     {
       "state": "Colorado",
-      "gas_regular": 3.099,
-      "gas_mid": 3.4722,
-      "gas_premium": 3.8089,
-      "gas_diesel": 4.4815
+      "gas_regular": 3.1391,
+      "gas_mid": 3.526,
+      "gas_premium": 3.8689,
+      "gas_diesel": 4.4712
     },
     {
       "state": "Connecticut",
-      "gas_regular": 3.4902,
-      "gas_mid": 4.2138,
-      "gas_premium": 4.6056,
-      "gas_diesel": 5.6297
+      "gas_regular": 3.4832,
+      "gas_mid": 4.2095,
+      "gas_premium": 4.6265,
+      "gas_diesel": 5.6112
     },
     {
       "state": "Delaware",
-      "gas_regular": 3.2028,
-      "gas_mid": 3.8125,
-      "gas_premium": 4.1079,
-      "gas_diesel": 5.3227
+      "gas_regular": 3.1651,
+      "gas_mid": 3.7827,
+      "gas_premium": 4.0977,
+      "gas_diesel": 5.3022
     },
     {
       "state": "District of Columbia",
-      "gas_regular": 3.833,
-      "gas_mid": 4.444,
-      "gas_premium": 4.8608,
-      "gas_diesel": 5.9968
+      "gas_regular": 3.8114,
+      "gas_mid": 4.4112,
+      "gas_premium": 4.8441,
+      "gas_diesel": 6.0377
     },
     {
       "state": "Florida",
-      "gas_regular": 3.2507,
-      "gas_mid": 3.7283,
-      "gas_premium": 4.0644,
-      "gas_diesel": 5.0145
+      "gas_regular": 3.2798,
+      "gas_mid": 3.7708,
+      "gas_premium": 4.1031,
+      "gas_diesel": 4.9992
     },
     {
       "state": "Georgia",
-      "gas_regular": 2.8514,
-      "gas_mid": 3.3319,
-      "gas_premium": 3.7667,
-      "gas_diesel": 4.5847
+      "gas_regular": 2.8509,
+      "gas_mid": 3.3486,
+      "gas_premium": 3.7845,
+      "gas_diesel": 4.5835
     },
     {
       "state": "Hawaii",
-      "gas_regular": 5.5083,
-      "gas_mid": 5.81,
-      "gas_premium": 6.0734,
-      "gas_diesel": 7.1442
+      "gas_regular": 5.4885,
+      "gas_mid": 5.7992,
+      "gas_premium": 6.0547,
+      "gas_diesel": 7.1343
     },
     {
       "state": "Idaho",
-      "gas_regular": 3.168,
-      "gas_mid": 3.4767,
-      "gas_premium": 3.7301,
-      "gas_diesel": 4.8674
+      "gas_regular": 3.1814,
+      "gas_mid": 3.4821,
+      "gas_premium": 3.7403,
+      "gas_diesel": 4.837
     },
     {
       "state": "Illinois",
-      "gas_regular": 3.5525,
-      "gas_mid": 4.1885,
-      "gas_premium": 4.7346,
-      "gas_diesel": 5.0147
+      "gas_regular": 3.5387,
+      "gas_mid": 4.1716,
+      "gas_premium": 4.7203,
+      "gas_diesel": 4.9918
     },
     {
       "state": "Indiana",
-      "gas_regular": 3.4295,
-      "gas_mid": 4.0367,
-      "gas_premium": 4.5593,
-      "gas_diesel": 5.137
+      "gas_regular": 3.4035,
+      "gas_mid": 4.0184,
+      "gas_premium": 4.5396,
+      "gas_diesel": 5.1123
     },
     {
       "state": "Iowa",
-      "gas_regular": 2.8456,
-      "gas_mid": 3.2056,
-      "gas_premium": 3.7392,
-      "gas_diesel": 4.3995
+      "gas_regular": 2.8388,
+      "gas_mid": 3.159,
+      "gas_premium": 3.7365,
+      "gas_diesel": 4.386
     },
     {
       "state": "Kansas",
-      "gas_regular": 2.9676,
-      "gas_mid": 3.3373,
-      "gas_premium": 3.6949,
-      "gas_diesel": 4.2986
+      "gas_regular": 2.9591,
+      "gas_mid": 3.3336,
+      "gas_premium": 3.6868,
+      "gas_diesel": 4.2896
     },
     {
       "state": "Kentucky",
-      "gas_regular": 2.9708,
-      "gas_mid": 3.5482,
-      "gas_premium": 3.9972,
-      "gas_diesel": 4.7217
+      "gas_regular": 3.0177,
+      "gas_mid": 3.5957,
+      "gas_premium": 4.0487,
+      "gas_diesel": 4.7204
     },
     {
       "state": "Louisiana",
-      "gas_regular": 2.9819,
-      "gas_mid": 3.4643,
-      "gas_premium": 3.8926,
-      "gas_diesel": 4.6558
+      "gas_regular": 3.0118,
+      "gas_mid": 3.5351,
+      "gas_premium": 3.9493,
+      "gas_diesel": 4.6607
     },
     {
       "state": "Maine",
-      "gas_regular": 3.3591,
-      "gas_mid": 3.8964,
-      "gas_premium": 4.4095,
-      "gas_diesel": 5.4318
+      "gas_regular": 3.3592,
+      "gas_mid": 3.8908,
+      "gas_premium": 4.3902,
+      "gas_diesel": 5.4252
     },
     {
       "state": "Maryland",
-      "gas_regular": 3.2631,
-      "gas_mid": 3.8787,
-      "gas_premium": 4.1749,
-      "gas_diesel": 5.3447
+      "gas_regular": 3.2363,
+      "gas_mid": 3.8571,
+      "gas_premium": 4.1655,
+      "gas_diesel": 5.3152
     },
     {
       "state": "Massachusetts",
-      "gas_regular": 3.3934,
-      "gas_mid": 4.0823,
-      "gas_premium": 4.475,
-      "gas_diesel": 5.446
+      "gas_regular": 3.3874,
+      "gas_mid": 4.0784,
+      "gas_premium": 4.4877,
+      "gas_diesel": 5.4357
     },
     {
       "state": "Michigan",
-      "gas_regular": 3.4626,
-      "gas_mid": 4.0972,
-      "gas_premium": 4.6977,
-      "gas_diesel": 5.0534
+      "gas_regular": 3.5321,
+      "gas_mid": 4.1612,
+      "gas_premium": 4.7602,
+      "gas_diesel": 5.0372
     },
     {
       "state": "Minnesota",
-      "gas_regular": 3.0358,
-      "gas_mid": 3.5463,
-      "gas_premium": 4.0439,
-      "gas_diesel": 4.6451
+      "gas_regular": 3.0778,
+      "gas_mid": 3.5866,
+      "gas_premium": 4.101,
+      "gas_diesel": 4.6331
     },
     {
       "state": "Mississippi",
-      "gas_regular": 3.0584,
-      "gas_mid": 3.5275,
-      "gas_premium": 3.9377,
-      "gas_diesel": 4.636
+      "gas_regular": 3.0697,
+      "gas_mid": 3.5601,
+      "gas_premium": 3.9583,
+      "gas_diesel": 4.6356
     },
     {
       "state": "Missouri",
-      "gas_regular": 2.9375,
-      "gas_mid": 3.3328,
-      "gas_premium": 3.676,
-      "gas_diesel": 4.4015
+      "gas_regular": 2.9407,
+      "gas_mid": 3.3289,
+      "gas_premium": 3.6814,
+      "gas_diesel": 4.3838
     },
     {
       "state": "Montana",
-      "gas_regular": 3.2779,
-      "gas_mid": 3.5881,
-      "gas_premium": 3.9658,
-      "gas_diesel": 4.5098
+      "gas_regular": 3.2814,
+      "gas_mid": 3.596,
+      "gas_premium": 3.9621,
+      "gas_diesel": 4.5011
     },
     {
       "state": "Nebraska",
-      "gas_regular": 3.104,
-      "gas_mid": 3.3775,
-      "gas_premium": 3.8673,
-      "gas_diesel": 4.4678
+      "gas_regular": 3.0903,
+      "gas_mid": 3.3769,
+      "gas_premium": 3.8616,
+      "gas_diesel": 4.4571
     },
     {
       "state": "Nevada",
-      "gas_regular": 4.2419,
-      "gas_mid": 4.5247,
-      "gas_premium": 4.8511,
-      "gas_diesel": 5.7654
+      "gas_regular": 4.2346,
+      "gas_mid": 4.5475,
+      "gas_premium": 4.8687,
+      "gas_diesel": 5.7385
     },
     {
       "state": "New Hampshire",
-      "gas_regular": 3.3476,
-      "gas_mid": 3.9671,
-      "gas_premium": 4.4187,
-      "gas_diesel": 5.3566
+      "gas_regular": 3.3397,
+      "gas_mid": 3.9482,
+      "gas_premium": 4.4212,
+      "gas_diesel": 5.3393
     },
     {
       "state": "New Jersey",
-      "gas_regular": 3.4067,
-      "gas_mid": 4.0312,
-      "gas_premium": 4.3647,
-      "gas_diesel": 5.2283
+      "gas_regular": 3.3998,
+      "gas_mid": 4.0317,
+      "gas_premium": 4.3535,
+      "gas_diesel": 5.214
     },
     {
       "state": "New Mexico",
-      "gas_regular": 3.1867,
-      "gas_mid": 3.6333,
-      "gas_premium": 3.9524,
-      "gas_diesel": 4.6249
+      "gas_regular": 3.2703,
+      "gas_mid": 3.7389,
+      "gas_premium": 4.0482,
+      "gas_diesel": 4.5994
     },
     {
       "state": "New York",
-      "gas_regular": 3.6084,
-      "gas_mid": 4.19,
-      "gas_premium": 4.5854,
-      "gas_diesel": 5.7581
+      "gas_regular": 3.5977,
+      "gas_mid": 4.1879,
+      "gas_premium": 4.5789,
+      "gas_diesel": 5.7435
     },
     {
       "state": "North Carolina",
-      "gas_regular": 3.1546,
-      "gas_mid": 3.6393,
-      "gas_premium": 4.0402,
-      "gas_diesel": 4.8115
+      "gas_regular": 3.1765,
+      "gas_mid": 3.6662,
+      "gas_premium": 4.0732,
+      "gas_diesel": 4.7977
     },
     {
       "state": "North Dakota",
-      "gas_regular": 3.0374,
-      "gas_mid": 3.4334,
-      "gas_premium": 3.7849,
-      "gas_diesel": 4.6352
+      "gas_regular": 3.0481,
+      "gas_mid": 3.4239,
+      "gas_premium": 3.783,
+      "gas_diesel": 4.6311
     },
     {
       "state": "Ohio",
-      "gas_regular": 2.7885,
-      "gas_mid": 3.3682,
-      "gas_premium": 3.9025,
-      "gas_diesel": 4.8014
+      "gas_regular": 2.8877,
+      "gas_mid": 3.4274,
+      "gas_premium": 3.9582,
+      "gas_diesel": 4.7659
     },
     {
       "state": "Oklahoma",
-      "gas_regular": 2.8103,
-      "gas_mid": 3.2338,
-      "gas_premium": 3.5416,
-      "gas_diesel": 4.1167
+      "gas_regular": 2.8705,
+      "gas_mid": 3.3237,
+      "gas_premium": 3.6142,
+      "gas_diesel": 4.1269
     },
     {
       "state": "Oregon",
-      "gas_regular": 3.7505,
-      "gas_mid": 3.9866,
-      "gas_premium": 4.2882,
-      "gas_diesel": 5.544
+      "gas_regular": 3.7462,
+      "gas_mid": 3.9966,
+      "gas_premium": 4.294,
+      "gas_diesel": 5.5139
     },
     {
       "state": "Pennsylvania",
-      "gas_regular": 3.6299,
-      "gas_mid": 4.1293,
-      "gas_premium": 4.5191,
-      "gas_diesel": 5.7653
+      "gas_regular": 3.6192,
+      "gas_mid": 4.1222,
+      "gas_premium": 4.5153,
+      "gas_diesel": 5.7565
     },
     {
       "state": "Rhode Island",
-      "gas_regular": 3.335,
-      "gas_mid": 4.064,
-      "gas_premium": 4.4539,
-      "gas_diesel": 5.2828
+      "gas_regular": 3.3255,
+      "gas_mid": 4.0833,
+      "gas_premium": 4.4436,
+      "gas_diesel": 5.2666
     },
     {
       "state": "South Carolina",
-      "gas_regular": 3.0704,
-      "gas_mid": 3.5809,
-      "gas_premium": 3.9422,
-      "gas_diesel": 4.5731
+      "gas_regular": 3.0853,
+      "gas_mid": 3.5947,
+      "gas_premium": 3.956,
+      "gas_diesel": 4.5619
     },
     {
       "state": "South Dakota",
-      "gas_regular": 3.016,
-      "gas_mid": 3.2755,
-      "gas_premium": 3.8014,
-      "gas_diesel": 4.395
+      "gas_regular": 3.0517,
+      "gas_mid": 3.3151,
+      "gas_premium": 3.8241,
+      "gas_diesel": 4.4285
     },
     {
       "state": "Tennessee",
-      "gas_regular": 2.998,
-      "gas_mid": 3.5092,
-      "gas_premium": 3.9199,
-      "gas_diesel": 4.7681
+      "gas_regular": 2.9846,
+      "gas_mid": 3.4968,
+      "gas_premium": 3.9099,
+      "gas_diesel": 4.7505
     },
     {
       "state": "Texas",
-      "gas_regular": 2.9443,
-      "gas_mid": 3.4616,
-      "gas_premium": 3.8385,
-      "gas_diesel": 4.4403
+      "gas_regular": 2.9567,
+      "gas_mid": 3.4949,
+      "gas_premium": 3.8734,
+      "gas_diesel": 4.4226
     },
     {
       "state": "Utah",
-      "gas_regular": 3.1417,
-      "gas_mid": 3.4067,
-      "gas_premium": 3.656,
-      "gas_diesel": 4.8158
+      "gas_regular": 3.1634,
+      "gas_mid": 3.4364,
+      "gas_premium": 3.6901,
+      "gas_diesel": 4.7929
     },
     {
       "state": "Vermont",
-      "gas_regular": 3.5689,
-      "gas_mid": 4.1639,
-      "gas_premium": 4.6352,
-      "gas_diesel": 5.3673
+      "gas_regular": 3.5608,
+      "gas_mid": 4.1554,
+      "gas_premium": 4.6212,
+      "gas_diesel": 5.3428
     },
     {
       "state": "Virginia",
-      "gas_regular": 3.287,
-      "gas_mid": 3.8205,
-      "gas_premium": 4.2055,
-      "gas_diesel": 5.4029
+      "gas_regular": 3.2776,
+      "gas_mid": 3.8156,
+      "gas_premium": 4.2059,
+      "gas_diesel": 5.3737
     },
     {
       "state": "Washington",
-      "gas_regular": 4.1158,
-      "gas_mid": 4.4085,
-      "gas_premium": 4.6652,
-      "gas_diesel": 5.9652
+      "gas_regular": 4.109,
+      "gas_mid": 4.4198,
+      "gas_premium": 4.6795,
+      "gas_diesel": 5.9618
     },
     {
       "state": "West Virginia",
-      "gas_regular": 3.2755,
-      "gas_mid": 3.7016,
-      "gas_premium": 4.1459,
-      "gas_diesel": 5.3868
+      "gas_regular": 3.2606,
+      "gas_mid": 3.6797,
+      "gas_premium": 4.1307,
+      "gas_diesel": 5.3631
     },
     {
       "state": "Wisconsin",
-      "gas_regular": 2.9751,
-      "gas_mid": 3.5983,
-      "gas_premium": 4.1457,
-      "gas_diesel": 4.7039
+      "gas_regular": 2.9725,
+      "gas_mid": 3.5848,
+      "gas_premium": 4.1394,
+      "gas_diesel": 4.6832
     },
     {
       "state": "Wyoming",
-      "gas_regular": 3.2437,
-      "gas_mid": 3.5236,
-      "gas_premium": 3.8122,
-      "gas_diesel": 4.8607
+      "gas_regular": 3.2675,
+      "gas_mid": 3.5295,
+      "gas_premium": 3.8256,
+      "gas_diesel": 4.8383
     }
   ]
 }
