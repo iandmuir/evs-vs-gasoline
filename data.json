@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T19:24:51.511Z",
+    "generatedAt": "2026-12-24T19:20:07.711Z",
     "pipelineVersion": "1.0.0",
     "feedsRefreshedThisRun": [
       "gas",
@@ -15,16 +15,16 @@
     "Alabama": {
       "stateCode": "AL",
       "gasPrices": {
-        "regular": 3.0257,
-        "midGrade": 3.5079,
-        "premium": 3.9225,
-        "diesel": 4.7769,
-        "updated": "2026-12-23",
+        "regular": 3.0387,
+        "midGrade": 3.5471,
+        "premium": 3.968,
+        "diesel": 4.7709,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.439,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.44,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -42,16 +42,16 @@
     "Alaska": {
       "stateCode": "AK",
       "gasPrices": {
-        "regular": 3.8691,
-        "midGrade": 4.0844,
-        "premium": 4.3195,
-        "diesel": 5.4135,
-        "updated": "2026-12-23",
+        "regular": 3.8675,
+        "midGrade": 4.0999,
+        "premium": 4.3137,
+        "diesel": 5.392,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.448,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.447,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -69,16 +69,16 @@
     "Arizona": {
       "stateCode": "AZ",
       "gasPrices": {
-        "regular": 3.5196,
-        "midGrade": 3.8827,
-        "premium": 4.2173,
-        "diesel": 5.0963,
-        "updated": "2026-12-23",
+        "regular": 3.522,
+        "midGrade": 3.897,
+        "premium": 4.2241,
+        "diesel": 5.0831,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.472,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.476,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -96,16 +96,16 @@
     "Arkansas": {
       "stateCode": "AR",
       "gasPrices": {
-        "regular": 2.924,
-        "midGrade": 3.4293,
-        "premium": 3.8139,
-        "diesel": 4.5054,
-        "updated": "2026-12-23",
+        "regular": 2.916,
+        "midGrade": 3.419,
+        "premium": 3.7901,
+        "diesel": 4.4846,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.473,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -123,16 +123,16 @@
     "California": {
       "stateCode": "CA",
       "gasPrices": {
-        "regular": 5.1448,
-        "midGrade": 5.3773,
-        "premium": 5.5778,
-        "diesel": 6.7982,
-        "updated": "2026-12-23",
+        "regular": 5.1449,
+        "midGrade": 5.3799,
+        "premium": 5.5797,
+        "diesel": 6.7954,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.5,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -150,16 +150,16 @@
     "Colorado": {
       "stateCode": "CO",
       "gasPrices": {
-        "regular": 3.099,
-        "midGrade": 3.4722,
-        "premium": 3.8089,
-        "diesel": 4.4815,
-        "updated": "2026-12-23",
+        "regular": 3.1391,
+        "midGrade": 3.526,
+        "premium": 3.8689,
+        "diesel": 4.4712,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.429,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.428,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -177,16 +177,16 @@
     "Connecticut": {
       "stateCode": "CT",
       "gasPrices": {
-        "regular": 3.4902,
-        "midGrade": 4.2138,
-        "premium": 4.6056,
-        "diesel": 5.6297,
-        "updated": "2026-12-23",
+        "regular": 3.4832,
+        "midGrade": 4.2095,
+        "premium": 4.6265,
+        "diesel": 5.6112,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.384,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -204,16 +204,16 @@
     "Delaware": {
       "stateCode": "DE",
       "gasPrices": {
-        "regular": 3.2028,
-        "midGrade": 3.8125,
-        "premium": 4.1079,
-        "diesel": 5.3227,
-        "updated": "2026-12-23",
+        "regular": 3.1651,
+        "midGrade": 3.7827,
+        "premium": 4.0977,
+        "diesel": 5.3022,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.407,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -231,16 +231,16 @@
     "District of Columbia": {
       "stateCode": "DC",
       "gasPrices": {
-        "regular": 3.833,
-        "midGrade": 4.444,
-        "premium": 4.8608,
-        "diesel": 5.9968,
-        "updated": "2026-12-23",
+        "regular": 3.8114,
+        "midGrade": 4.4112,
+        "premium": 4.8441,
+        "diesel": 6.0377,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.406,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -258,16 +258,16 @@
     "Florida": {
       "stateCode": "FL",
       "gasPrices": {
-        "regular": 3.2507,
-        "midGrade": 3.7283,
-        "premium": 4.0644,
-        "diesel": 5.0145,
-        "updated": "2026-12-23",
+        "regular": 3.2798,
+        "midGrade": 3.7708,
+        "premium": 4.1031,
+        "diesel": 4.9992,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.42,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -285,16 +285,16 @@
     "Georgia": {
       "stateCode": "GA",
       "gasPrices": {
-        "regular": 2.8514,
-        "midGrade": 3.3319,
-        "premium": 3.7667,
-        "diesel": 4.5847,
-        "updated": "2026-12-23",
+        "regular": 2.8509,
+        "midGrade": 3.3486,
+        "premium": 3.7845,
+        "diesel": 4.5835,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.412,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -312,16 +312,16 @@
     "Hawaii": {
       "stateCode": "HI",
       "gasPrices": {
-        "regular": 5.5083,
-        "midGrade": 5.81,
-        "premium": 6.0734,
-        "diesel": 7.1442,
-        "updated": "2026-12-23",
+        "regular": 5.4885,
+        "midGrade": 5.7992,
+        "premium": 6.0547,
+        "diesel": 7.1343,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.549,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -339,16 +339,16 @@
     "Idaho": {
       "stateCode": "ID",
       "gasPrices": {
-        "regular": 3.168,
-        "midGrade": 3.4767,
-        "premium": 3.7301,
-        "diesel": 4.8674,
-        "updated": "2026-12-23",
+        "regular": 3.1814,
+        "midGrade": 3.4821,
+        "premium": 3.7403,
+        "diesel": 4.837,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.401,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -366,16 +366,16 @@
     "Illinois": {
       "stateCode": "IL",
       "gasPrices": {
-        "regular": 3.5525,
-        "midGrade": 4.1885,
-        "premium": 4.7346,
-        "diesel": 5.0147,
-        "updated": "2026-12-23",
+        "regular": 3.5387,
+        "midGrade": 4.1716,
+        "premium": 4.7203,
+        "diesel": 4.9918,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.426,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.423,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -393,16 +393,16 @@
     "Indiana": {
       "stateCode": "IN",
       "gasPrices": {
-        "regular": 3.4295,
-        "midGrade": 4.0367,
-        "premium": 4.5593,
-        "diesel": 5.137,
-        "updated": "2026-12-23",
+        "regular": 3.4035,
+        "midGrade": 4.0184,
+        "premium": 4.5396,
+        "diesel": 5.1123,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.459,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -420,16 +420,16 @@
     "Iowa": {
       "stateCode": "IA",
       "gasPrices": {
-        "regular": 2.8456,
-        "midGrade": 3.2056,
-        "premium": 3.7392,
-        "diesel": 4.3995,
-        "updated": "2026-12-23",
+        "regular": 2.8388,
+        "midGrade": 3.159,
+        "premium": 3.7365,
+        "diesel": 4.386,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.358,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -447,16 +447,16 @@
     "Kansas": {
       "stateCode": "KS",
       "gasPrices": {
-        "regular": 2.9676,
-        "midGrade": 3.3373,
-        "premium": 3.6949,
-        "diesel": 4.2986,
-        "updated": "2026-12-23",
+        "regular": 2.9591,
+        "midGrade": 3.3336,
+        "premium": 3.6868,
+        "diesel": 4.2896,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.427,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.428,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -474,16 +474,16 @@
     "Kentucky": {
       "stateCode": "KY",
       "gasPrices": {
-        "regular": 2.9708,
-        "midGrade": 3.5482,
-        "premium": 3.9972,
-        "diesel": 4.7217,
-        "updated": "2026-12-23",
+        "regular": 3.0177,
+        "midGrade": 3.5957,
+        "premium": 4.0487,
+        "diesel": 4.7204,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.441,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.44,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -501,16 +501,16 @@
     "Louisiana": {
       "stateCode": "LA",
       "gasPrices": {
-        "regular": 2.9819,
-        "midGrade": 3.4643,
-        "premium": 3.8926,
-        "diesel": 4.6558,
-        "updated": "2026-12-23",
+        "regular": 3.0118,
+        "midGrade": 3.5351,
+        "premium": 3.9493,
+        "diesel": 4.6607,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.484,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -528,16 +528,16 @@
     "Maine": {
       "stateCode": "ME",
       "gasPrices": {
-        "regular": 3.3591,
-        "midGrade": 3.8964,
-        "premium": 4.4095,
-        "diesel": 5.4318,
-        "updated": "2026-12-23",
+        "regular": 3.3592,
+        "midGrade": 3.8908,
+        "premium": 4.3902,
+        "diesel": 5.4252,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.462,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -555,16 +555,16 @@
     "Maryland": {
       "stateCode": "MD",
       "gasPrices": {
-        "regular": 3.2631,
-        "midGrade": 3.8787,
-        "premium": 4.1749,
-        "diesel": 5.3447,
-        "updated": "2026-12-23",
+        "regular": 3.2363,
+        "midGrade": 3.8571,
+        "premium": 4.1655,
+        "diesel": 5.3152,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.356,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -582,16 +582,16 @@
     "Massachusetts": {
       "stateCode": "MA",
       "gasPrices": {
-        "regular": 3.3934,
-        "midGrade": 4.0823,
-        "premium": 4.475,
-        "diesel": 5.446,
-        "updated": "2026-12-23",
+        "regular": 3.3874,
+        "midGrade": 4.0784,
+        "premium": 4.4877,
+        "diesel": 5.4357,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.434,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -609,16 +609,16 @@
     "Michigan": {
       "stateCode": "MI",
       "gasPrices": {
-        "regular": 3.4626,
-        "midGrade": 4.0972,
-        "premium": 4.6977,
-        "diesel": 5.0534,
-        "updated": "2026-12-23",
+        "regular": 3.5321,
+        "midGrade": 4.1612,
+        "premium": 4.7602,
+        "diesel": 5.0372,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.428,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -636,16 +636,16 @@
     "Minnesota": {
       "stateCode": "MN",
       "gasPrices": {
-        "regular": 3.0358,
-        "midGrade": 3.5463,
-        "premium": 4.0439,
-        "diesel": 4.6451,
-        "updated": "2026-12-23",
+        "regular": 3.0778,
+        "midGrade": 3.5866,
+        "premium": 4.101,
+        "diesel": 4.6331,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.389,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -663,16 +663,16 @@
     "Mississippi": {
       "stateCode": "MS",
       "gasPrices": {
-        "regular": 3.0584,
-        "midGrade": 3.5275,
-        "premium": 3.9377,
-        "diesel": 4.636,
-        "updated": "2026-12-23",
+        "regular": 3.0697,
+        "midGrade": 3.5601,
+        "premium": 3.9583,
+        "diesel": 4.6356,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.443,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -690,16 +690,16 @@
     "Missouri": {
       "stateCode": "MO",
       "gasPrices": {
-        "regular": 2.9375,
-        "midGrade": 3.3328,
-        "premium": 3.676,
-        "diesel": 4.4015,
-        "updated": "2026-12-23",
+        "regular": 2.9407,
+        "midGrade": 3.3289,
+        "premium": 3.6814,
+        "diesel": 4.3838,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.44,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -717,16 +717,16 @@
     "Montana": {
       "stateCode": "MT",
       "gasPrices": {
-        "regular": 3.2779,
-        "midGrade": 3.5881,
-        "premium": 3.9658,
-        "diesel": 4.5098,
-        "updated": "2026-12-23",
+        "regular": 3.2814,
+        "midGrade": 3.596,
+        "premium": 3.9621,
+        "diesel": 4.5011,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.429,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -744,16 +744,16 @@
     "Nebraska": {
       "stateCode": "NE",
       "gasPrices": {
-        "regular": 3.104,
-        "midGrade": 3.3775,
-        "premium": 3.8673,
-        "diesel": 4.4678,
-        "updated": "2026-12-23",
+        "regular": 3.0903,
+        "midGrade": 3.3769,
+        "premium": 3.8616,
+        "diesel": 4.4571,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.431,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.434,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -771,16 +771,16 @@
     "Nevada": {
       "stateCode": "NV",
       "gasPrices": {
-        "regular": 4.2419,
-        "midGrade": 4.5247,
-        "premium": 4.8511,
-        "diesel": 5.7654,
-        "updated": "2026-12-23",
+        "regular": 4.2346,
+        "midGrade": 4.5475,
+        "premium": 4.8687,
+        "diesel": 5.7385,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.446,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -798,16 +798,16 @@
     "New Hampshire": {
       "stateCode": "NH",
       "gasPrices": {
-        "regular": 3.3476,
-        "midGrade": 3.9671,
-        "premium": 4.4187,
-        "diesel": 5.3566,
-        "updated": "2026-12-23",
+        "regular": 3.3397,
+        "midGrade": 3.9482,
+        "premium": 4.4212,
+        "diesel": 5.3393,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.489,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -825,16 +825,16 @@
     "New Jersey": {
       "stateCode": "NJ",
       "gasPrices": {
-        "regular": 3.4067,
-        "midGrade": 4.0312,
-        "premium": 4.3647,
-        "diesel": 5.2283,
-        "updated": "2026-12-23",
+        "regular": 3.3998,
+        "midGrade": 4.0317,
+        "premium": 4.3535,
+        "diesel": 5.214,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.441,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -852,16 +852,16 @@
     "New Mexico": {
       "stateCode": "NM",
       "gasPrices": {
-        "regular": 3.1867,
-        "midGrade": 3.6333,
-        "premium": 3.9524,
-        "diesel": 4.6249,
-        "updated": "2026-12-23",
+        "regular": 3.2703,
+        "midGrade": 3.7389,
+        "premium": 4.0482,
+        "diesel": 4.5994,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.424,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -879,16 +879,16 @@
     "New York": {
       "stateCode": "NY",
       "gasPrices": {
-        "regular": 3.6084,
-        "midGrade": 4.19,
-        "premium": 4.5854,
-        "diesel": 5.7581,
-        "updated": "2026-12-23",
+        "regular": 3.5977,
+        "midGrade": 4.1879,
+        "premium": 4.5789,
+        "diesel": 5.7435,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.411,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -906,16 +906,16 @@
     "North Carolina": {
       "stateCode": "NC",
       "gasPrices": {
-        "regular": 3.1546,
-        "midGrade": 3.6393,
-        "premium": 4.0402,
-        "diesel": 4.8115,
-        "updated": "2026-12-23",
+        "regular": 3.1765,
+        "midGrade": 3.6662,
+        "premium": 4.0732,
+        "diesel": 4.7977,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.433,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.432,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -933,16 +933,16 @@
     "North Dakota": {
       "stateCode": "ND",
       "gasPrices": {
-        "regular": 3.0374,
-        "midGrade": 3.4334,
-        "premium": 3.7849,
-        "diesel": 4.6352,
-        "updated": "2026-12-23",
+        "regular": 3.0481,
+        "midGrade": 3.4239,
+        "premium": 3.783,
+        "diesel": 4.6311,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.466,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -960,16 +960,16 @@
     "Ohio": {
       "stateCode": "OH",
       "gasPrices": {
-        "regular": 2.7885,
-        "midGrade": 3.3682,
-        "premium": 3.9025,
-        "diesel": 4.8014,
-        "updated": "2026-12-23",
+        "regular": 2.8877,
+        "midGrade": 3.4274,
+        "premium": 3.9582,
+        "diesel": 4.7659,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.442,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.441,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -987,16 +987,16 @@
     "Oklahoma": {
       "stateCode": "OK",
       "gasPrices": {
-        "regular": 2.8103,
-        "midGrade": 3.2338,
-        "premium": 3.5416,
-        "diesel": 4.1167,
-        "updated": "2026-12-23",
+        "regular": 2.8705,
+        "midGrade": 3.3237,
+        "premium": 3.6142,
+        "diesel": 4.1269,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.442,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1014,16 +1014,16 @@
     "Oregon": {
       "stateCode": "OR",
       "gasPrices": {
-        "regular": 3.7505,
-        "midGrade": 3.9866,
-        "premium": 4.2882,
-        "diesel": 5.544,
-        "updated": "2026-12-23",
+        "regular": 3.7462,
+        "midGrade": 3.9966,
+        "premium": 4.294,
+        "diesel": 5.5139,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.412,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1041,16 +1041,16 @@
     "Pennsylvania": {
       "stateCode": "PA",
       "gasPrices": {
-        "regular": 3.6299,
-        "midGrade": 4.1293,
-        "premium": 4.5191,
-        "diesel": 5.7653,
-        "updated": "2026-12-23",
+        "regular": 3.6192,
+        "midGrade": 4.1222,
+        "premium": 4.5153,
+        "diesel": 5.7565,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.448,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1068,16 +1068,16 @@
     "Rhode Island": {
       "stateCode": "RI",
       "gasPrices": {
-        "regular": 3.335,
-        "midGrade": 4.064,
-        "premium": 4.4539,
-        "diesel": 5.2828,
-        "updated": "2026-12-23",
+        "regular": 3.3255,
+        "midGrade": 4.0833,
+        "premium": 4.4436,
+        "diesel": 5.2666,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.48,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1095,16 +1095,16 @@
     "South Carolina": {
       "stateCode": "SC",
       "gasPrices": {
-        "regular": 3.0704,
-        "midGrade": 3.5809,
-        "premium": 3.9422,
-        "diesel": 4.5731,
-        "updated": "2026-12-23",
+        "regular": 3.0853,
+        "midGrade": 3.5947,
+        "premium": 3.956,
+        "diesel": 4.5619,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.43,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.429,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1122,16 +1122,16 @@
     "South Dakota": {
       "stateCode": "SD",
       "gasPrices": {
-        "regular": 3.016,
-        "midGrade": 3.2755,
-        "premium": 3.8014,
-        "diesel": 4.395,
-        "updated": "2026-12-23",
+        "regular": 3.0517,
+        "midGrade": 3.3151,
+        "premium": 3.8241,
+        "diesel": 4.4285,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.377,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1149,16 +1149,16 @@
     "Tennessee": {
       "stateCode": "TN",
       "gasPrices": {
-        "regular": 2.998,
-        "midGrade": 3.5092,
-        "premium": 3.9199,
-        "diesel": 4.7681,
-        "updated": "2026-12-23",
+        "regular": 2.9846,
+        "midGrade": 3.4968,
+        "premium": 3.9099,
+        "diesel": 4.7505,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.445,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1176,16 +1176,16 @@
     "Texas": {
       "stateCode": "TX",
       "gasPrices": {
-        "regular": 2.9443,
-        "midGrade": 3.4616,
-        "premium": 3.8385,
-        "diesel": 4.4403,
-        "updated": "2026-12-23",
+        "regular": 2.9567,
+        "midGrade": 3.4949,
+        "premium": 3.8734,
+        "diesel": 4.4226,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.449,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.448,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1203,16 +1203,16 @@
     "Utah": {
       "stateCode": "UT",
       "gasPrices": {
-        "regular": 3.1417,
-        "midGrade": 3.4067,
-        "premium": 3.656,
-        "diesel": 4.8158,
-        "updated": "2026-12-23",
+        "regular": 3.1634,
+        "midGrade": 3.4364,
+        "premium": 3.6901,
+        "diesel": 4.7929,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.404,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.406,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1230,16 +1230,16 @@
     "Vermont": {
       "stateCode": "VT",
       "gasPrices": {
-        "regular": 3.5689,
-        "midGrade": 4.1639,
-        "premium": 4.6352,
-        "diesel": 5.3673,
-        "updated": "2026-12-23",
+        "regular": 3.5608,
+        "midGrade": 4.1554,
+        "premium": 4.6212,
+        "diesel": 5.3428,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
-        "usdPerKwh": 0.395,
-        "updated": "2026-12-23",
+        "usdPerKwh": 0.396,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1257,16 +1257,16 @@
     "Virginia": {
       "stateCode": "VA",
       "gasPrices": {
-        "regular": 3.287,
-        "midGrade": 3.8205,
-        "premium": 4.2055,
-        "diesel": 5.4029,
-        "updated": "2026-12-23",
+        "regular": 3.2776,
+        "midGrade": 3.8156,
+        "premium": 4.2059,
+        "diesel": 5.3737,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.471,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1284,16 +1284,16 @@
     "Washington": {
       "stateCode": "WA",
       "gasPrices": {
-        "regular": 4.1158,
-        "midGrade": 4.4085,
-        "premium": 4.6652,
-        "diesel": 5.9652,
-        "updated": "2026-12-23",
+        "regular": 4.109,
+        "midGrade": 4.4198,
+        "premium": 4.6795,
+        "diesel": 5.9618,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.406,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1311,16 +1311,16 @@
     "West Virginia": {
       "stateCode": "WV",
       "gasPrices": {
-        "regular": 3.2755,
-        "midGrade": 3.7016,
-        "premium": 4.1459,
-        "diesel": 5.3868,
-        "updated": "2026-12-23",
+        "regular": 3.2606,
+        "midGrade": 3.6797,
+        "premium": 4.1307,
+        "diesel": 5.3631,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.547,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1338,16 +1338,16 @@
     "Wisconsin": {
       "stateCode": "WI",
       "gasPrices": {
-        "regular": 2.9751,
-        "midGrade": 3.5983,
-        "premium": 4.1457,
-        "diesel": 4.7039,
-        "updated": "2026-12-23",
+        "regular": 2.9725,
+        "midGrade": 3.5848,
+        "premium": 4.1394,
+        "diesel": 4.6832,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.451,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
@@ -1365,16 +1365,16 @@
     "Wyoming": {
       "stateCode": "WY",
       "gasPrices": {
-        "regular": 3.2437,
-        "midGrade": 3.5236,
-        "premium": 3.8122,
-        "diesel": 4.8607,
-        "updated": "2026-12-23",
+        "regular": 3.2675,
+        "midGrade": 3.5295,
+        "premium": 3.8256,
+        "diesel": 4.8383,
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "evChargingPublic": {
         "usdPerKwh": 0.465,
-        "updated": "2026-12-23",
+        "updated": "2026-12-24",
         "source": "AAA"
       },
       "elecResidential": {
